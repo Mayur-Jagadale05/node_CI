@@ -1,8 +1,9 @@
 from node:22-alpine
 
+# Set the working directory
 workdir /app
 
-copy package.json* ./
+COPY package*.json ./
 
 run npm ci
 
